@@ -66,9 +66,9 @@ I started my career working account takeover and unauthorized-transaction claims
 
 ## Related projects
 
-- [FinCEN Advisory & Guidance Tracker](https://github.com/angelalara1219)
-- [CTR/GTO Monitor](https://github.com/angelalara1219)
-- [Sanctions List Tracker](https://github.com/angelalara1219)
+- [FinCEN Advisory & Guidance Tracker](https://github.com/angelalara1219/fincen-advisory-guidance-tracker)
+- [CTR/GTO Monitor](https://github.com/angelalara1219/ctr-gto-monitor)
+- [Sanctions List Tracker](https://github.com/angelalara1219/sanctions-list-tracker)
 
 ---
 Angela Lara, CAMS · [LinkedIn](https://www.linkedin.com/in/angela-lara-cams-197b6251/)
